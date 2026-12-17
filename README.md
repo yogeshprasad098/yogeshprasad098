@@ -4,7 +4,7 @@ I build tools for things that annoy me. Most of them run anywhere; macOS gets sp
 
 Currently making things at [Tyldra](https://github.com/tyldra):
 
-- **[keynook](https://github.com/tyldra/keynook)**: keeps your .env secrets in your OS keychain, not in a file you'll commit by accident one day.
+- **[keynook](https://github.com/tyldra/keynook)**: one home for your API keys. Add a key once and your terminals, apps, MCP servers and coding agents use it by name, straight from your OS keychain.
 - **[chargectl](https://github.com/tyldra/chargectl)**: tells your MacBook battery when to stop charging, even below 80%. An AlDente alternative.
 
 More soon, probably.
